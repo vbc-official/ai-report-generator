@@ -1,0 +1,18 @@
+{
+  "name": "ai-report-generator",
+  "displayName": "AI Report Generator - Compile raw metrics and updates into executive weekly, monthly, and project reports | Tổng hợp số liệu thành báo cáo tuần, tháng và báo cáo tiến độ dự án",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-report-generator",
+  "homepage": "https://github.com/vbc-official/ai-report-generator",
+  "description": "Compile raw metrics and updates into executive weekly, monthly, and project reports. Tổng hợp số liệu thành báo cáo tuần, tháng và báo cáo tiến độ dự án. Target: Managers, Analysts, Teams / Quản lý, Chuyên viên phân tích.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Weekly & monthly executive updates (Báo cáo điều hành tuần / tháng):",
+    "Synthesize operational KPIs, wins, misses, and top priorities for leadership",
+    "Project & sprint status reports (Báo cáo tiến độ dự án / sprint):"
+  ]
+}
