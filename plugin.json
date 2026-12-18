@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-report-generator",
   "homepage": "https://github.com/vbc-official",
-  "description": "Compile raw metrics and updates into executive weekly, monthly, and project reports. Tổng hợp số liệu thành báo cáo tuần, tháng và báo cáo tiến độ dự án. Target: Managers, Analysts, Teams / Quản lý, Chuyên viên phân tích.",
+  "description": "Compile raw metrics and updates into executive weekly, monthly, and project reports | Tổng hợp số liệu thành báo cáo tuần, tháng và báo cáo tiến độ dự án",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Weekly & monthly executive updates (Báo cáo điều hành tuần / tháng):",

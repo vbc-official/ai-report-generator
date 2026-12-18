@@ -1,7 +1,7 @@
 ---
 name: ai-report-generator
 description: >-
-  Use when applying AI Report Generator: Compile raw metrics and updates into executive weekly, monthly, and project reports. Tổng hợp số liệu thành báo cáo tuần, tháng và báo cáo tiến độ dự án.
+  Use when you need to compile raw metrics and updates into executive weekly, monthly, and project reports | Kích hoạt khi cần tổng hợp số liệu thành báo cáo tuần, tháng và báo cáo tiến độ dự án.
 ---
 
 # AI Report Generator
