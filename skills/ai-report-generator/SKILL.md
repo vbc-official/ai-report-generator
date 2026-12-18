@@ -1,15 +1,7 @@
 ---
 name: ai-report-generator
-description: Compile raw metrics and updates into executive weekly, monthly, and project reports. Tổng hợp số liệu thành báo cáo tuần, tháng và báo cáo tiến độ dự án.
-metadata:
-  title: "AI Report Generator"
-  group: "Global Bilingual"
-  target_users: "Managers, Analysts, Teams / Quản lý, Chuyên viên phân tích"
-  menu_categories:
-    - "Business"
-    - "Data & Analytics"
-    - "Documents"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Report Generator: Compile raw metrics and updates into executive weekly, monthly, and project reports. Tổng hợp số liệu thành báo cáo tuần, tháng và báo cáo tiến độ dự án.
 ---
 
 # AI Report Generator
